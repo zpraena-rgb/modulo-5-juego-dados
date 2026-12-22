@@ -1,15 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + TS</title>
+    <title>Juego de dados</title>
   </head>
   <body>
     <div id="app">
-      <h1>TypeScript Sandbox</h1>
+      <h1>Tira los dados</h1>
+      <button id= "lanzar" type="button">Pulsa para lanzar el dado</button>
+      <button id= "plantar" type="button">Pulsa para plantarte</button>
+      <button id="nueva-partida" type="button">Nueva partida</button>
+      <img id="cara" src="/imagenes/cara1.png" alt="Cara del dado" />
+      <p id="puntuacion"></p>
+      <p id="mensajes"></p>
     </div>
     <script type="module" src="/src/main.ts"></script>
+    <link rel="stylesheet" href="/src/style.css">
+
   </body>
 </html>
